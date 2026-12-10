@@ -1,0 +1,9 @@
+{
+  "ranking": "precision",
+  "strategy": "shared",
+  "k": 5,
+  "threshold": 0.17500000000000004,
+  "validation_f1": 0.6393972012917115,
+  "selection_rule": "Maximum validation F1; ties prefer smaller k and shared pool.",
+  "test_used_for_selection": false
+}

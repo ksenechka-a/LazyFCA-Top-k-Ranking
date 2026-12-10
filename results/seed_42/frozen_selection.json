@@ -1,0 +1,9 @@
+{
+  "ranking": "support",
+  "strategy": "balanced_quota",
+  "k": 10,
+  "threshold": 0.3500000000000001,
+  "validation_f1": 0.6503667481662592,
+  "selection_rule": "Maximum validation F1; ties prefer smaller k and shared pool.",
+  "test_used_for_selection": false
+}

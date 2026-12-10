@@ -1,0 +1,10 @@
+{
+  "metric": "precision_times_support",
+  "strategy": "balanced_quota",
+  "k": 10,
+  "threshold": 0.4000000000000001,
+  "validation_f1": 0.6474127557160048,
+  "cap_uses_frozen_main_configuration": true,
+  "separate_size_cap": 12,
+  "custom_has_size_constraint": false
+}

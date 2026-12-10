@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "selected_k": 10,
+  "avg_generated": 93.39434343434344,
+  "avg_retained": 10.0,
+  "tree_mean_path_conditions_all_test": 4.992727272727273,
+  "tree_mean_path_conditions_examples": 5.0,
+  "mean_full_conditions_per_selected_candidate_examples": 10.76,
+  "mean_compact_conditions_per_selected_candidate_examples": 9.44,
+  "n_explanation_queries": 5,
+  "compression_scope": "Greedy deletion preserves training coverage; not a claim of logical equivalence on all future objects."
+}

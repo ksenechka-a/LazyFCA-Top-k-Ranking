@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "train_n": 7402,
+  "patterns": 1000,
+  "repeats": 7,
+  "same_coverage_for_every_pattern": true,
+  "method": "Median of 7 passes, alternating order; uncached bitset intersection vs direct NumPy filtering.",
+  "fast_seconds_median": 0.00975719594862312,
+  "naive_seconds_median": 0.49045755190309137,
+  "speedup": 50.26623985882972,
+  "model_setup_seconds": 0.062041488010436296,
+  "setup_note": "Full model fit, including masks and neighbor storage; benchmark excludes setup for both methods.",
+  "fast_passes_seconds": [
+    0.00975719594862312,
+    0.009314199909567833,
+    0.008978770929388702,
+    0.010414857999421656,
+    0.011387513019144535,
+    0.010743011953309178,
+    0.009739948902279139
+  ],
+  "naive_passes_seconds": [
+    0.5077410219237208,
+    0.469378870096989,
+    0.4764959819149226,
+    0.4599299100227654,
+    0.49943753704428673,
+    0.49045755190309137,
+    0.5737156720133498
+  ],
+  "platform": "macOS-15.7.9-x86_64-i386-64bit"
+}

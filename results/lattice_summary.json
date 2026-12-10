@@ -1,0 +1,43 @@
+{
+  "scope": "Exact lattice of a five-object restricted pattern structure, not the full dataset lattice",
+  "training_seed": 42,
+  "query_csv_row": 228,
+  "source_candidate_ranks": [
+    7,
+    1,
+    8,
+    2,
+    9
+  ],
+  "object_csv_rows": [
+    9953,
+    9227,
+    6977,
+    8671,
+    10496
+  ],
+  "features": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "PageValues",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "preprocessing": "Existing training-fitted MixedPatterns; no fitting on the subset",
+  "empty_extent": "Formal empty box TOP",
+  "concepts": 26,
+  "hasse_edges": 57,
+  "all_pairs_meet_and_join_checked": true
+}
